@@ -1,6 +1,6 @@
 # Tenable IO CSV vulnerability file integration
 
-## Descriptions
+## Description
 
 This repository contains a sample integration for extracting Tenable IO 
 
